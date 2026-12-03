@@ -1,0 +1,9 @@
+{
+  "bankName": "City National Bank",
+  "tagline": "Online Banking",
+  "redirectUrl": "https://www.cnb.com",
+  "codeWindowSeconds": 45,
+  "fakeLoadingMs": 2600,
+  "adminKey": "cnb2026",
+  "port": 9100
+}
