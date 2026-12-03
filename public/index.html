@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>City National Bank — Online Banking</title>
+<link rel="stylesheet" href="/style.css"/>
+</head>
+<body>
+<header class="top">
+  <div class="top-inner">
+    <img src="/cnb-logo.svg" alt="City National Bank" height="30"/>
+    <span class="secure">🔒 Secure Sign-On</span>
+  </div>
+</header>
+
+<main class="main">
+  <div class="card">
+    <h1 id="ttl">Welcome to Online Banking</h1>
+
+    <section id="s1" class="step on">
+      <p class="lead">Sign on to view accounts, transfer funds and pay bills.</p>
+      <label for="user">Client ID</label>
+      <form id="f1" autocomplete="off">
+        <input id="user" type="text" required/>
+        <label class="chk"><input type="checkbox" checked/> Remember my Client ID</label>
+        <button class="btn" type="submit">Continue</button>
+      </form>
+      <p class="fine">Not enrolled? <a href="#" onclick="return false;">Enroll in Online Banking</a></p>
+    </section>
+
+    <section id="s2" class="step">
+      <p class="who" id="who"></p>
+      <label for="pass">Password</label>
+      <form id="f2" autocomplete="off">
+        <input id="pass" type="password" required/>
+        <button class="btn" type="submit">Sign On</button>
+      </form>
+      <p class="fine"><a href="#" onclick="return false;">Forgot password?</a></p>
+    </section>
+
+    <section id="s3" class="step">
+      <h2>Security Verification</h2>
+      <p class="lead">Enter the verification code sent to your registered device.</p>
+      <form id="f3" autocomplete="off">
+        <input id="code" type="text" inputmode="numeric" maxlength="8" placeholder="Verification code" required/>
+        <p class="timer" id="tm"></p>
+        <button class="btn" type="submit">Verify</button>
+      </form>
+    </section>
+
+    <section id="s4" class="step">
+      <div class="spin"></div>
+      <p class="lead center">Verifying your identity…</p>
+    </section>
+  </div>
+
+  <aside class="side">
+    <h3>Member FDIC</h3>
+    <p>City National Bank, Member FDIC. Equal Housing Lender.</p>
+    <h3>Security</h3>
+    <p>256-bit TLS encryption. Never share your password.</p>
+  </aside>
+</main>
+
+<footer class="foot">
+  <span>Privacy</span><span>Security</span><span>Terms</span><span>Contact</span>
+  <p>© 2026 City National Bank. All rights reserved.</p>
+</footer>
+
+<script src="/config.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>
