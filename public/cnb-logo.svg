@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 30" width="230" height="30">
+  <rect x="0" y="3" width="24" height="24" rx="3" fill="#c8a04a"/>
+  <path d="M12 8l6 3.4v5.2c0 3.8-2.6 6.3-6 7.4-3.4-1.1-6-3.6-6-7.4v-5.2z" fill="#003057"/>
+  <text x="33" y="15" font-family="Helvetica,Arial,sans-serif" font-size="13" font-weight="700" fill="#ffffff" letter-spacing=".4">CITY NATIONAL</text>
+  <text x="33" y="26" font-family="Helvetica,Arial,sans-serif" font-size="10" font-weight="400" fill="#c8a04a" letter-spacing="3.4">BANK</text>
+</svg>
